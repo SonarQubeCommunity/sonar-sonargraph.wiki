@@ -9,3 +9,7 @@ Sonargraph Plugin Versions 3.1 and newer is only executed for
 * Projects that have an assigned quality profile containing at least one active Sonargraph rule.
 
 For compatibility with SonarQube, check http://docs.sonarqube.org/display/PLUG/Plugin+Version+Matrix
+
+Compatibility with Sonargraph: All versions newer than Sonargraph 7.1.6 are compatible with plugin versions above 3.0
+
+	
