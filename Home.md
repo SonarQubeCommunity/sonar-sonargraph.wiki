@@ -5,8 +5,8 @@ Any questions about the plugin should be sent to support(at)hello2morrow.com
 
 ##Compatibility##
 Sonargraph Plugin Versions 3.1 and newer is only executed for
-- Java projects
-- Projects that have an assigned quality profile containing at least one active Sonargraph rule.
+* Java projects
+* Projects that have an assigned quality profile containing at least one active Sonargraph rule.
 
 For SonarQube 4.3, you need at least Sonargraph Plugin Version 3.2.
 For SonarQube 4.4, you need at least Sonargraph Plugin Version 3.3.
