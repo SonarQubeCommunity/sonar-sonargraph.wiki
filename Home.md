@@ -3,7 +3,7 @@ This serves as an overview to the functionality of this plugin and will contain 
 Release notes with details of recently added/fixed issues is given at the bottom of the page.
 Any questions about the plugin should be sent to support(at)hello2morrow.com
 
-##Compatibility##
+## Compatibility ##
 Sonargraph Plugin Versions 3.1 and newer is only executed for
 * Java projects
 * Projects that have an assigned quality profile containing at least one active Sonargraph rule.
@@ -12,4 +12,5 @@ For compatibility with SonarQube, check http://docs.sonarqube.org/display/PLUG/P
 
 Compatibility with Sonargraph: All versions newer than Sonargraph 7.1.6 are compatible with plugin versions above 3.0
 
-	
+## Configuration and Setup ##	
+Please check http://www.hello2morrow.com/products/sonargraph/sonar for details.
