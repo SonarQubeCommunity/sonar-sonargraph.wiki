@@ -14,3 +14,5 @@ Compatibility with Sonargraph: All versions newer than Sonargraph 7.1.6 are comp
 
 ## Configuration and Setup
 Please check http://www.hello2morrow.com/products/sonargraph/sonar for details.
+
+## Release Notes
