@@ -16,3 +16,6 @@ Compatibility with Sonargraph: All versions newer than Sonargraph 7.1.6 are comp
 Please check http://www.hello2morrow.com/products/sonargraph/sonar for details.
 
 ## Release Notes
+### Version 3.5
+* Ensure compatibility with SonarQube version 5.2 and later.
+* Fix NPE when executing the analysis locally without having generated a Sonargraph report.
